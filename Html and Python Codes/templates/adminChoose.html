@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operations for Admins Only!!</title>
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      body {
+        background-color: lightgray;
+      }
+
+      button {
+        font-size: 200 px;
+        padding: 15px 32px;
+        border-radius: 50px;
+        margin-top: 200px;
+        margin-left: 50px;
+        width: 400px;
+        size: 500cm;
+        height: 70px;
+        color: green;
+        font-size: 25px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="http://127.0.0.1:5000/"
+              >Home <span class="sr-only">(current)</span></a
+            >
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewoperations"
+              >View Schedual<span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewdoctor"
+              >View Doctor <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewpatient"
+              >View Patients <span class="sr-only">(current)</span></a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <button
+      type="submit"
+      onclick="location.href = 'http://127.0.0.1:5000/adddoctor';"
+    >
+      Add Doctor
+    </button>
+    <button
+      type="submit"
+      onclick="location.href = 'http://127.0.0.1:5000/addpatient';"
+    >
+      Add Patient
+    </button>
+    <button
+      type="submit"
+      onclick="location.href = 'http://127.0.0.1:5000/addschedual ';"
+    >
+      Add Operation in Schedule
+    </button>
+    {% if succ %}
+    <div class="alert alert-success" role="alert">{{succ}}</div>
+    {% endif %}
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <style>
+    .content {
+      max-width: 500px;
+      margin: auto;
+      margin-top: 60px;
+    }
+  </style>
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Schedual</title>
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="http://127.0.0.1:5000/"
+              >Home <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewadmin"
+              >Adminstration <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewdoctor"
+              >View Doctor <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewpatient"
+              >View Patient <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/viewoperations"
+              >View Schedual <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/ContactUs"
+              >Contact Us!! <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item"></li>
+          <a class="nav-link" href="http://127.0.0.1:5000/viewadminchoices"
+              >Admins Operations <span class="sr-only">(current)</span></a
+            >
+          </li>
+          <li class="nav-item">
+        </ul>
+      </div>
+    </nav>
+    <h1 class="content">Add a Schedule</h1>
+    <form
+      action="http://localhost:5000/addschedual"
+      method="POST"
+      class="content"
+    >
+      <div class="form-group">
+        <label for="8">Patient Name</label>
+        <input
+          name="P_name"
+          type="text"
+          class="form-control"
+          id="8"
+          aria-describedby="emailHelp"
+          placeholder="Enter Patient Name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="7">Patient SSN</label>
+        <input
+          name="P_SSN"
+          type="number"
+          class="form-control"
+          id="7"
+          aria-describedby="emailHelp"
+          placeholder="Enter Patient SSN"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="6">Doctor Name</label>
+        <input
+          name="S_name"
+          type="text"
+          class="form-control"
+          id="6"
+          aria-describedby="emailHelp"
+          placeholder="Enter Doctor Name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="5">Doctor SSN</label>
+        <input
+          name="S_SSN"
+          type="number"
+          class="form-control"
+          id="5"
+          aria-describedby="emailHelp"
+          placeholder="Enter Doctor SSN"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="4">Room Number</label>
+        <input
+          name="R_NO"
+          type="number"
+          class="form-control"
+          id="4"
+          aria-describedby="emailHelp"
+          placeholder="#########"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="3">Operation Cost</label>
+        <input
+          name="O_Cost"
+          type="number"
+          class="form-control"
+          id="3"
+          aria-describedby="emailHelp"
+          placeholder="Enter Cost in USD ($)"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="2">Operation Date</label>
+        <input
+          name="O_Date"
+          type="text"
+          class="form-control"
+          id="2"
+          aria-describedby="emailHelp"
+          placeholder="Day / Month / Year / Hour:Minute"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="1">Operation Name</label>
+        <input
+          name="O_Name"
+          type="text"
+          class="form-control"
+          id="1"
+          aria-describedby="emailHelp"
+          placeholder="Example: Coronary Angioplasty"
+        />
+      </div>
+
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </body>
+</html>
